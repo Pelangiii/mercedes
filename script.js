@@ -11,14 +11,14 @@
   const EVOLUTION_ERAS = [
     {
       year: "1886",
-      model: "1886 · Benz Patent-Motorwagen",
+      model: "1886 · Benz Patent Motorwagen",
       headline: "The birth certificate of the automobile",
       meta: "DRP Patent No. 37435 · Carl Benz · World's First Motorcar",
       kicker: "Origin Era · 1886",
       image: "assets/evo-1886.jpg",
       frameType: "light",
       description:
-        'Designed by Carl Benz in 1885 and granted Imperial Patent No. 37435 in Berlin on 29 January 1886, the Benz Patent-Motorwagen introduced internal combustion propulsion built from the ground up as a dedicated motor vehicle rather than a converted carriage.',
+        "Designed by Carl Benz in 1885 and granted Imperial Patent No. 37435 in Berlin on 29 January 1886, the Benz Patent Motorwagen introduced internal combustion propulsion built from the ground up as a dedicated motor vehicle rather than a converted carriage.",
       specs: [
         { label: "Patent Date", value: "29 Jan 1886" },
         { label: "Patent No.", value: "DRP 37435" },
@@ -36,9 +36,9 @@
       image: "assets/evo-1954.jpg",
       frameType: "light",
       description:
-        'Born directly from the international racing triumphs of the 1952 W 194 race car, the 1954 300 SL brought "Super Light" engineering and mechanical direct fuel injection to the road. Its signature upward-opening doors made it an immortal icon of twentieth-century design.',
+        'Born directly from the international racing triumphs of the 1952 W 194 race car, the 1954 300 SL brought "Super Light" engineering and mechanical direct fuel injection to the road. Its signature upward opening doors made it an immortal icon of twentieth century design.',
       specs: [
-        { label: "Production", value: "1954 – 1957" },
+        { label: "Production", value: "1954 to 1957" },
         { label: "Model Code", value: "W 198 I" },
         { label: "Signature", value: "Gullwing Spaceframe" }
       ],
@@ -54,7 +54,7 @@
       image: "assets/evo-1963.jpg",
       frameType: "light",
       description:
-        "Unveiled at the 1963 Frankfurt International Motor Show, the Mercedes-Benz 600 redefined state-of-the-art flagship engineering. Powered by a bespoke 6.3-litre V8 with whisper-quiet hydraulic power controls, it set the blueprint for ultra-luxury Mercedes-Maybach lineage.",
+        "Unveiled at the 1963 Frankfurt International Motor Show, the Mercedes-Benz 600 redefined state of the art flagship engineering. Powered by a bespoke 6.3 litre V8 with whisper quiet hydraulic power controls, it set the blueprint for ultra luxury Mercedes Maybach lineage.",
       specs: [
         { label: "Debut", value: "IAA Frankfurt 1963" },
         { label: "Model Code", value: "W 100" },
@@ -65,18 +65,18 @@
     },
     {
       year: "1981",
-      model: "1981 · Mercedes-Benz S-Class (W 126)",
+      model: "1981 · Mercedes-Benz S Class (W 126)",
       headline: "Pioneering modern occupant safety",
-      meta: "World's First Series-Production Airbag & Belt Tensioner",
+      meta: "World's First Series Production Airbag & Belt Tensioner",
       kicker: "Safety Breakthrough · 1981",
       image: "assets/evo-1981.jpg",
       frameType: "light",
       description:
-        "In 1981, the W 126 S-Class became the world's first series-production passenger car equipped with a driver's airbag and passenger belt tensioner. Unfolding within milliseconds during impact, it transformed automotive occupant safety across the entire global industry.",
+        "In 1981, the W 126 S Class became the world's first series production passenger car equipped with a driver's airbag and passenger belt tensioner. Unfolding within milliseconds during impact, it transformed automotive occupant safety across the entire global industry.",
       specs: [
         { label: "Milestone Year", value: "1981" },
-        { label: "Model Series", value: "W 126 S-Class" },
-        { label: "Breakthrough", value: "Series-Production Airbag" }
+        { label: "Model Series", value: "W 126 S Class" },
+        { label: "Breakthrough", value: "Series Production Airbag" }
       ],
       ctaLabel: "Explore Safety Heritage",
       ctaHref: "https://www.mercedes-benz.com/en/art-and-culture/museum/"
@@ -84,13 +84,13 @@
     {
       year: "2026",
       model: "2026 · Mercedes-Benz EQS Flagship Electric",
-      headline: "All-electric flagship of a new era",
-      meta: "Up to 770 km WLTP · One-Bow Aerodynamics · MBUX Hyperscreen",
+      headline: "All electric flagship of a new era",
+      meta: "Up to 770 km WLTP · One Bow Aerodynamics · MBUX Hyperscreen",
       kicker: "Electric Era · 2026",
       image: "assets/evo-2026.jpg",
       frameType: "light",
       description:
-        "Carrying 140 years of innovation into the zero-emission era, the all-electric EQS flagship fuses record-setting aerodynamic efficiency with the pillar-to-pillar MBUX Hyperscreen, rear-axle steering, and whisper-quiet luxury touring up to 770 km WLTP.",
+        "Carrying 140 years of innovation into the zero emission era, the all electric EQS flagship fuses record setting aerodynamic efficiency with the pillar to pillar MBUX Hyperscreen, rear axle steering, and whisper quiet luxury touring up to 770 km WLTP.",
       specs: [
         { label: "WLTP Range", value: "Up to 770 km" },
         { label: "Performance", value: "333 hp / 565 Nm" },
@@ -122,9 +122,9 @@
       ovr: "OVR 97",
       ovrPercent: 97,
       image: "assets/driver-antonelli-cutout.png",
-      imageAlt: "Andrea Kimi Antonelli #12 full-body portrait",
+      imageAlt: "Andrea Kimi Antonelli #12 full body portrait",
       trait1Label: "MACHINE",
-      trait1Value: "MERCEDES-AMG F1 W17 E PERFORMANCE",
+      trait1Value: "MERCEDES AMG F1 W17 E PERFORMANCE",
       trait2Label: "SIGNATURE ACHIEVEMENT",
       trait2Value: "YOUNGEST WORLD CHAMPION IN F1 HISTORY (20 YRS)",
       tabs: {
@@ -155,9 +155,9 @@
       ovr: "OVR 94",
       ovrPercent: 94,
       image: "assets/driver-russell-cutout.png",
-      imageAlt: "George Russell #63 full-body portrait",
+      imageAlt: "George Russell #63 full body portrait",
       trait1Label: "MACHINE",
-      trait1Value: "MERCEDES-AMG F1 W17 E PERFORMANCE",
+      trait1Value: "MERCEDES AMG F1 W17 E PERFORMANCE",
       trait2Label: "SIGNATURE ACHIEVEMENT",
       trait2Value: "8× GP WINNER · 14× POLE SITTER · 2026 AUS/AUT/AZE WINNER",
       tabs: {
@@ -181,19 +181,19 @@
   ];
 
   const SEARCH_INDEX = [
-    { title: "Story — Heritage & Brand World", meta: "Video hero overview & divisions (EQ, AMG, Maybach)", badge: "Section", target: "#story" },
+    { title: "Story · Heritage & Brand World", meta: "Video hero overview & divisions (EQ, AMG, Maybach)", badge: "Section", target: "#story" },
     { title: "Mercedes-Benz Museum Stuttgart", meta: "9 exhibition levels, 1,500+ exhibits since 1886", badge: "Museum", target: "#museum" },
-    { title: "1886 · Benz Patent-Motorwagen", meta: "Evolution 01 — World's first patented automobile", badge: "Evolution", evoIndex: 0, target: "#evolution" },
-    { title: '1954 · Mercedes-Benz 300 SL "Gullwing"', meta: "Evolution 02 — Iconic W 198 sports car", badge: "Evolution", evoIndex: 1, target: "#evolution" },
-    { title: '1963 · Mercedes-Benz 600 "Large Mercedes"', meta: "Evolution 03 — Sovereign luxury flagship W 100", badge: "Evolution", evoIndex: 2, target: "#evolution" },
-    { title: "1981 · Mercedes-Benz S-Class (W 126)", meta: "Evolution 04 — First series-production airbag", badge: "Evolution", evoIndex: 3, target: "#evolution" },
-    { title: "2026 · Mercedes-Benz EQS Flagship Electric", meta: "Evolution 05 — Up to 770 km WLTP electric flagship", badge: "Evolution", evoIndex: 4, target: "#evolution" },
+    { title: "1886 · Benz Patent Motorwagen", meta: "Evolution 01 · World's first patented automobile", badge: "Evolution", evoIndex: 0, target: "#evolution" },
+    { title: '1954 · Mercedes-Benz 300 SL "Gullwing"', meta: "Evolution 02 · Iconic W 198 sports car", badge: "Evolution", evoIndex: 1, target: "#evolution" },
+    { title: '1963 · Mercedes-Benz 600 "Large Mercedes"', meta: "Evolution 03 · Sovereign luxury flagship W 100", badge: "Evolution", evoIndex: 2, target: "#evolution" },
+    { title: "1981 · Mercedes-Benz S Class (W 126)", meta: "Evolution 04 · First series production airbag", badge: "Evolution", evoIndex: 3, target: "#evolution" },
+    { title: "2026 · Mercedes-Benz EQS Flagship Electric", meta: "Evolution 05 · Up to 770 km WLTP electric flagship", badge: "Evolution", evoIndex: 4, target: "#evolution" },
     { title: "F1 Championship Record (9 WCC · 10 WDC)", meta: "144 Grand Prix Wins · 156 Poles · 337 Podiums", badge: "AMG F1", target: "#f1-records" },
-    { title: "#12 Andrea Kimi Antonelli — 2026 World Champion", meta: "442 pts · 10 wins · Youngest F1 champion in history", badge: "Driver", driverIndex: 0, target: "#drivers" },
-    { title: "#63 George Russell — Mercedes-AMG F1 Driver", meta: "294 pts (P3) · 8 career wins · 14 career poles", badge: "Driver", driverIndex: 1, target: "#drivers" },
+    { title: "#12 Andrea Kimi Antonelli · 2026 World Champion", meta: "442 pts · 10 wins · Youngest F1 champion in history", badge: "Driver", driverIndex: 0, target: "#drivers" },
+    { title: "#63 George Russell · Mercedes AMG F1 Driver", meta: "294 pts (P3) · 8 career wins · 14 career poles", badge: "Driver", driverIndex: 1, target: "#drivers" },
     { title: "Journal & News (2026 Season)", meta: "Antonelli's title, W17 9th Constructors' crown & Kuala Lumpur", badge: "Journal", target: "#journal" },
     { title: "Our Partners (2026 Roster)", meta: "PETRONAS, INEOS, Microsoft, CrowdStrike, adidas, SAP, Stripe, Vercel & more", badge: "Partners", target: "#partners" },
-    { title: "Testimonials — Voices of the Star", meta: "Ola Källenius, Andrea Kimi Antonelli & Lewis Hamilton", badge: "Voices", target: "#testimonials" }
+    { title: "Testimonials · Voices of the Star", meta: "Ola Källenius, Andrea Kimi Antonelli & Lewis Hamilton", badge: "Voices", target: "#testimonials" }
   ];
 
   /* -------------------------------------------------------
