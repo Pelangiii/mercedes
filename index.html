@@ -4,559 +4,929 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mercedes</title>
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
-  <!-- bootstrap -->
-  <link rel="stylesheet" href="bootstrap/bootstrap-5.3.3/dist/css/bootstrap.min.css">
-  <!-- logo -->
-  <link rel="shortcut icon" href="assets/New logo.png" type="imge/x-icon">
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  <!-- awesome link -->
-  <link rel="stylesheet" type="text/css"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <!-- Bootstrap Via CDN -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <!--bootstrap icon cdn link-->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" integrity="sha384-b6lVK+yci+bfDmaY1u0zE8YYJt0TZxLEAFyYSLHId4xoVvsrQu3INevFKo+Xir8e" crossorigin="anonymous">
-<!-- link footer -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta name="description" content="Where heritage, engineering, and icons come together — Explore the 1886–2026 evolution of Mercedes-Benz, the Stuttgart Museum, and the 2026 Double World Champion Mercedes-AMG PETRONAS F1 Team.">
+  <title>Mercedes-Benz — Heritage, Evolution &amp; Formula 1</title>
 
+  <!-- Favicon -->
+  <link rel="icon" href="assets/New logo.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  
+  <a class="skip-link" href="#story">Skip to main content</a>
 
-  <div class="back">
-    <nav class="navbar navbar-expand-lg">
-      <div class="container">
-        <a class="navbar-brand me-auto" href="#">
-          <img src="assets/New logo.png" alt="Logo" width="90" height="90">
-        </a>
+  <!-- =========================================================
+       HEADER / NAVBAR (Synced to Site Sections)
+  ========================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#story" class="brand-lockup" aria-label="Mercedes-Benz Home">
+        <img src="assets/New logo.png" alt="Mercedes-Benz Star" class="brand-star" width="40" height="40">
+        <span class="brand-wordmark">Mercedes-Benz</span>
+      </a>
 
-        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-          <div class="offcanvas-header">
-            <!-- <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
-              <img src="assets/HEROOOOOOO 3.svg" alt="Logo">
-            </h5> -->
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-          </div>
-          <div class="offcanvas-body tex">
-            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
-              <li class="nav-item">
-                <a class="nav-link mx-lg-2 active" aria-current="page" href="#">Mercedes</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link mx-lg-2" href="#">History</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link mx-lg-2" href="#">New Product</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link mx-lg-2" href="#">Mercedes-AMG PETRONAS</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link mx-lg-2" href="#">Customer</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <!-- <a href="#" class="login-button me-3">Login</a> -->
-        <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
-          aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#story" class="nav-link is-active" data-nav="story">Story</a></li>
+          <li><a href="#museum" class="nav-link" data-nav="museum">Museum</a></li>
+          <li><a href="#evolution" class="nav-link" data-nav="evolution">Evolution</a></li>
+          <li><a href="#f1" class="nav-link" data-nav="f1">AMG F1</a></li>
+          <li><a href="#journal" class="nav-link" data-nav="journal">Journal</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn search-trigger" id="open-search" aria-label="Search Mercedes-Benz evolution, F1 drivers, and news" title="Search (/)">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="open-drawer" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
         </button>
       </div>
-    </nav>
-    <!-- end navbaf -->
+    </div>
+  </header>
 
-    <!-- hero -->
-      <div class="hero mt-5">
-      <div class="container col-xxl-8 px-4 py-5">
-        <div class="row justify-content-start align-items-center py-5">
-          <div class="col-lg-6 ps-0">
-            <h1 class="display-5 fw-bold text-light lh-1 mb-3">History and brand
-              world</h1>
-            <p class="lead text-light">The Mercedes star is more than just a logo. Mercedes-Benz stands for
-              exciting experiences based on timeless design, cutting-edge technology and attention to detail.</p>
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-              <button type="button" class="btn btn-outline-secondary btn-lg px-4">More details</button>
+  <!-- Mobile Slide-in Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <a href="#story" class="brand-lockup drawer-brand">
+        <img src="assets/New logo.png" alt="Mercedes-Benz Star" class="brand-star" width="34" height="34">
+        <span class="brand-wordmark">Mercedes-Benz</span>
+      </a>
+      <button type="button" class="icon-btn drawer-close" id="close-drawer" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="#story" class="drawer-link">Story</a>
+      <a href="#museum" class="drawer-link">Museum</a>
+      <a href="#evolution" class="drawer-link">Evolution</a>
+      <a href="#f1" class="drawer-link">AMG F1</a>
+      <a href="#drivers" class="drawer-link">F1 Drivers</a>
+      <a href="#journal" class="drawer-link">Journal</a>
+      <a href="#partners" class="drawer-link">Partners</a>
+    </nav>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-light-solid w-full" id="drawer-search-btn">
+        Search Evolution &amp; F1
+      </button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (Full-Bleed Video + Draft 2 Copy & Divisions)
+    ========================================================== -->
+    <section class="hero" id="story" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" id="hero-video" autoplay muted loop playsinline poster="assets/HEROOOOOOO.jpg">
+          <source src="assets/EAKK.mp4" type="video/mp4">
+        </video>
+        <div class="hero-mobile-pattern"></div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="hero-eyebrow">Since 1886 &middot; History &amp; Brand World</span>
+          <h1 class="hero-title" id="hero-title">
+            Where heritage,<br>
+            engineering, and icons<br>
+            come together
+          </h1>
+          <p class="hero-lead">
+            From the very first Patent-Motorwagen in 1886 to the precision of modern Formula 1 engineering,
+            explore over a century of Mercedes-Benz innovation. Step inside our curated archive,
+            discover the stories behind iconic silhouettes, and see how every milestone continues to shape
+            the future of mobility.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#evolution" class="btn btn-pill-primary">Explore</a>
+            <a href="#museum" class="btn btn-pill-outline">Visit The Museum</a>
+          </div>
+
+          <!-- Across eras & divisions -->
+          <div class="hero-divisions">
+            <p class="divisions-label">Across eras &amp; divisions</p>
+            <div class="divisions-logos" role="list" aria-label="Mercedes-Benz Divisions">
+              <!-- Mercedes-EQ -> jumps to 2026 EQS Evolution slide -->
+              <a href="#evolution" class="division-link division-eq" data-jump-evo="4" role="listitem" aria-label="Explore Mercedes-EQ 2026 Electric Flagship" title="Jump to 2026 Electric Flagship">
+                <svg class="division-svg division-svg-eq" viewBox="0 0 112 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M44 10H22C13.2 10 6 16.3 6 24C6 31.7 13.2 38 22 38H44" stroke="#00A1E0" stroke-width="5.6" stroke-linecap="round"/>
+                  <line x1="16" y1="24" x2="41" y2="24" stroke="#00A1E0" stroke-width="5.2" stroke-linecap="round"/>
+                  <path d="M98.5 29.8C100.1 27.6 101 24.9 101 22C101 13.7 93.4 8 83.2 8C72.6 8 64.5 15 64.5 24C64.5 33 72.6 40 83.2 40C86.9 40 90.4 39 93.3 37.3" stroke="#00A1E0" stroke-width="5.6" stroke-linecap="round"/>
+                  <line x1="85.5" y1="26.5" x2="103" y2="41" stroke="#00A1E0" stroke-width="5.6" stroke-linecap="round"/>
+                </svg>
+              </a>
+
+              <!-- Mercedes-AMG -> jumps to AMG F1 Section -->
+              <a href="#f1" class="division-link division-amg" role="listitem" aria-label="Explore Mercedes-AMG PETRONAS F1 Team" title="Explore Mercedes-AMG PETRONAS F1">
+                <svg class="division-svg division-svg-amg" viewBox="0 0 210 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon points="10,27 25,7 36,7 21,27" fill="currentColor"/>
+                  <polygon points="27,27 42,7 49.5,7 34.5,27" fill="currentColor"/>
+                  <polygon points="40,27 55,7 60.5,7 45.5,27" fill="currentColor"/>
+                  <polygon points="50.5,27 65.5,7 69.8,7 54.8,27" fill="currentColor"/>
+                  <polygon points="59.5,27 74.5,7 77.8,7 62.8,27" fill="currentColor"/>
+                  <path d="M68 27L83.5 7H108V27H99.2V22.8H81.4L77.9 27H68ZM85.6 17.5H99.2V12.2H89.8L85.6 17.5Z" fill="currentColor"/>
+                  <path d="M113 27V7H124.2L135.2 18.8L146.2 7H157.5V27H149V14.6L137.4 27H133L121.5 14.6V27H113Z" fill="currentColor"/>
+                  <path d="M162.5 17C162.5 10.6 168 7 177.2 7H203V13H178.4C173.4 13 171.2 14.3 171.2 17C171.2 19.7 173.5 21 178.4 21H194.2V19.2H183.2V14.5H203V27H177.2C168 27 162.5 23.4 162.5 17Z" fill="currentColor"/>
+                </svg>
+              </a>
+
+              <!-- Mercedes-Maybach -> jumps to 1963 600 Luxury Flagship Evolution slide -->
+              <a href="#evolution" class="division-link division-maybach" data-jump-evo="2" role="listitem" aria-label="Explore Sovereign Luxury Heritage" title="Jump to 1963 Luxury Flagship">
+                <span class="maybach-wordmark">MAYBACH</span>
+              </a>
             </div>
           </div>
         </div>
       </div>
 
-     </div>   
+      <div class="hero-bottom-bar">
+        <div class="container hero-bottom-inner">
+          <a href="#museum" class="scroll-cue" aria-label="Scroll to Mercedes-Benz Museum">
+            <span class="scroll-cue-line"></span>
+            <span class="scroll-cue-text">Scroll to discover</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-     <!-- <div class="back"> -->
-      <video autoplay muted loop id="background-video">
-          <source src="assets/EAKK.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-      </video>
-  
-      <!-- Konten "About Us" -->
-      
-   <!-- </div>  -->
-  
+    <!-- =========================================================
+         MERCEDES-BENZ MUSEUM STUTTGART
+    ========================================================== -->
+    <section class="section museum-section" id="museum" aria-labelledby="museum-heading">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-content reveal">
+            <span class="section-eyebrow">Discover how history was made</span>
+            <h2 class="section-title" id="museum-heading">Mercedes-Benz Museum Stuttgart</h2>
+            <p class="section-copy">
+              Nine levels showcasing stunning vehicles and more than 1,500 exhibits across 16,500 square
+              metres. Discover automotive and contemporary history dating back to 1886 — from the world's
+              first patented car to the electric and Formula 1 engineering icons of today.
+            </p>
 
-     
+            <div class="museum-stats" aria-label="Museum facts">
+              <div class="stat-item">
+                <span class="stat-value">9</span>
+                <span class="stat-label">Exhibition Levels</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">1,500+</span>
+                <span class="stat-label">Curated Exhibits</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">16,500 m&sup2;</span>
+                <span class="stat-label">Architectural Space</span>
+              </div>
+            </div>
 
-     
-  
-   
-    <!-- end hero -->
+            <div class="action-row">
+              <a href="https://www.mercedes-benz.com/en/art-and-culture/museum/" target="_blank" rel="noopener noreferrer" class="btn btn-dark-pill">
+                Mercedes Museum
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
 
-  </div>
-  <!-- about us  -->
-
-  <div class="about-us">
-    <div class="container">
-      <div class="row">
-        <div class="flex">
-          <p>Discover how history was made</p>
-          <h1>Mercedes-Benz Museum Stuttgart</h1>
-          <h3>Nine levels showcasing stunning vehicles and more than 1,500 exhibits across 16,500 square
-            metres. Discover automotive and contemporary history dating back to 1886. From the world's
-            first patented car to the hydrogen-powered vehicle from this millennium.</h3>
-          <div class="social-links">
-            <a href="https://web.facebook.com/MercedesBenzID/?_rdc=1&_rdr"> <i class="fab fa-facebook-f"></i></a></a>
-            <a href="https://x.com/MercedesBenz?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"> <i
-                class="fab fa-twitter"></i></a></a>
-            <a href="https://www.instagram.com/mercedesbenzid/?hl=en"> <i class="fab fa-instagram"></i></a></a>
+              <div class="social-row" aria-label="Mercedes-Benz Social Media">
+                <a href="https://www.facebook.com/MercedesBenzID/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Mercedes-Benz Indonesia on Facebook">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+                </a>
+                <a href="https://x.com/MercedesBenz" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Mercedes-Benz on X">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/mercedesbenzid/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Mercedes-Benz Indonesia on Instagram">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+              </div>
+            </div>
           </div>
-          <a href="https://www.mercedes-benz.com/en/art-and-culture/museum/" class="btn">Mercedes Museum</a>
 
-
-        </div>
-        <div class="flex">
-          <img width="662" height="500" src="assets/gedung.avif" alt="museum">
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- HISTORY -->
-
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <div class="judul px-3 ">
-          <p class="text-center" style="color: gray;">Vehicle highlights</p>
-          <h1 class="text-center">Mercedes stars: icons, legends and passion</h1>
-          <p class="text-center" style="color: grey;">The three-pointed star in a laurel wreath was created in 1925. This marks the birth of the
-            Mercedes-Benz brand.
-            Experience the most impressive vehicle highlights that have shaped the legendary brand up to now</p>
+          <div class="split-media reveal">
+            <figure class="editorial-frame">
+              <img src="assets/gedung.avif" alt="Mercedes-Benz Museum architecture in Stuttgart" loading="lazy" width="662" height="500">
+              <figcaption class="frame-caption">Stuttgart, Germany &middot; Double-Helix Architecture</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
-      
-    </div>
-  </div>
-  
+    </section>
 
-  <div class="container1">
-    <div class="card">
-      <img src="assets/Merah.webp" alt="">
-      <div class="content">
-        <h2>1954 | Mercedes-Benz 300 SL &quot;Gullwing&quot</h2>
-        <p>Born in motorsport: in 1952, Mercedes-Benz achieved great international success with the 300 SL race car (W
-          194). "SL" – the letters stand for "super light". Since 1954, the legendary SL has lived through series
-          production vehicles, starting with the 300 SL "Gullwing". Every generation continues the unique tradition.</p>
-      </div>
+    <!-- =========================================================
+         CURATED EVOLUTION SHOWCASE (1886 — 2026 Drag-Carousel Style)
+    ========================================================== -->
+    <section class="evolution-section" id="evolution" aria-labelledby="evolution-heading">
+      <div class="evolution-shell">
+        <!-- Giant Monumental Watermark Year -->
+        <div class="evo-watermark" id="evo-watermark" aria-hidden="true">1886</div>
 
-    </div>
-    <div class="card">
-      <img src="assets/hitam.webp" alt="">
-      <div class="content">
-        <h2>1963 | Mercedes-Benz 600 &quot;Large Mercedes&quot;</h2>
-        <p>The presentation of the 600 at the Frankfurt International Motor Show Germany in September 1963 was a real
-          sensation. Conceived as an exclusive representative vehicle for the highest demands, the new top-of-the-line
-          model was equipped as standard with technical features that were unique and represented the state of the art
-          at the time.</p>
-      </div>
+        <!-- Top Editorial Info & Year Stepper -->
+        <div class="container evo-top">
+          <div class="evo-copy" id="evo-copy">
+            <span class="section-eyebrow">Curated Evolution &middot; 1886 &mdash; 2026</span>
+            <p class="evo-model" id="evo-model">1886 &middot; Benz Patent-Motorwagen</p>
+            <h2 class="evo-headline" id="evolution-heading">The birth certificate of the automobile</h2>
+            <p class="evo-meta" id="evo-meta">DRP Patent No. 37435 &middot; Carl Benz &middot; Three-Wheeled Pioneer</p>
+            <button type="button" class="evo-discover-btn" id="evo-discover-btn">
+              Discover
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="13 6 19 12 13 18"></polyline>
+              </svg>
+            </button>
+          </div>
 
-    </div>
-    <div class="card">
-      <img src="assets/pucet.webp" alt="">
-      <div class="content">
-        <h2>Mercedes-Benz &#x201C;Stroke Eight&#x201D</h2>
-        <p>The four-cylinder models 200 D to 220 were combined in the W 115 model series, while the two six-cylinder
-          models 230 and 250 were assigned the W 114 model series designation. The "new generation” models after their
-          release in 1968 are still commonly referred to as "Stroke 8 models"</p>
+          <div class="evo-era-pills" role="tablist" aria-label="Select Evolution Year">
+            <button type="button" class="evo-era-pill is-active" role="tab" aria-selected="true" data-evo-index="0">1886</button>
+            <button type="button" class="evo-era-pill" role="tab" aria-selected="false" data-evo-index="1">1954</button>
+            <button type="button" class="evo-era-pill" role="tab" aria-selected="false" data-evo-index="2">1963</button>
+            <button type="button" class="evo-era-pill" role="tab" aria-selected="false" data-evo-index="3">1981</button>
+            <button type="button" class="evo-era-pill" role="tab" aria-selected="false" data-evo-index="4">2026</button>
+          </div>
+        </div>
 
-      </div>
+        <!-- Interactive Horizontal Draggable Car Stage -->
+        <div class="evo-stage" id="evo-stage" aria-label="Drag or swipe horizontally to explore Mercedes-Benz evolution">
+          <!-- Custom Floating Drag Cursor -->
+          <div class="evo-drag-cursor" id="evo-drag-cursor" aria-hidden="true">Drag</div>
 
-    </div>
-    <div class="card">
-      <img src="assets/kebukaaa.webp" alt="">
-      <div class="content">
-        <h2>1977 | Mercedes-Benz 123 model series estate</h2>
-        <p>With great diversity, in January 1976 the new mid-range generation (W 123) impressed customers who waited up
-          to a year at first for their car due to the high demand. The saloon was followed in 1977 by the coupé, a
-          saloon with a long wheelbase and with the first ever factory-built estate.</p>
+          <div class="evo-track" id="evo-track">
+            <!-- Slide 0: 1886 -->
+            <figure class="evo-slide is-active" data-slide-index="0">
+              <div class="evo-visual">
+                <img src="assets/evo-1886.jpg" alt="1886 Benz Patent-Motorwagen 3D side profile" draggable="false">
+              </div>
+              <figcaption class="evo-slide-tag">1886 &middot; Benz Patent-Motorwagen</figcaption>
+            </figure>
 
-      </div>
+            <!-- Slide 1: 1954 -->
+            <figure class="evo-slide" data-slide-index="1">
+              <div class="evo-visual">
+                <img src="assets/evo-1954.jpg" alt="1954 Mercedes-Benz 300 SL Gullwing 3D side profile" draggable="false" loading="lazy">
+              </div>
+              <figcaption class="evo-slide-tag">1954 &middot; 300 SL &ldquo;Gullwing&rdquo;</figcaption>
+            </figure>
 
-    </div>
-  </div>
+            <!-- Slide 2: 1963 -->
+            <figure class="evo-slide" data-slide-index="2">
+              <div class="evo-visual">
+                <img src="assets/evo-1963.jpg" alt="1963 Mercedes-Benz 600 Large Mercedes 3D side profile" draggable="false" loading="lazy">
+              </div>
+              <figcaption class="evo-slide-tag">1963 &middot; 600 &ldquo;Large Mercedes&rdquo;</figcaption>
+            </figure>
 
-  <!-- history 2 -->
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <div class="judul px-3 ">
-          <p class="text-center" style="color: gray;">Milestones</p>
-          <h1 class="text-center">Automobile History: Innovations & Highlights</h1>
-          <p class="text-center" style="color: grey;">The fascinating success story begins in 1886 with the inventions of Carl Benz and Gottlieb
-            Daimler. The development of motors for land, water, and air was in full swing. The world's first automobile was
-            followed by other inventions that decisively shaped the history of automotive development. Experience the
-            milestones of Mercedes-Benz.</p>
+            <!-- Slide 3: 1981 -->
+            <figure class="evo-slide" data-slide-index="3">
+              <div class="evo-visual">
+                <img src="assets/evo-1981.jpg" alt="1981 Mercedes-Benz S-Class W 126 3D side profile" draggable="false" loading="lazy">
+              </div>
+              <figcaption class="evo-slide-tag">1981 &middot; S-Class (W 126)</figcaption>
+            </figure>
+
+            <!-- Slide 4: 2026 -->
+            <figure class="evo-slide" data-slide-index="4">
+              <div class="evo-visual">
+                <img src="assets/evo-2026.jpg" alt="2026 Mercedes-Benz EQS All-Electric Flagship 3D side profile" draggable="false" loading="lazy">
+              </div>
+              <figcaption class="evo-slide-tag">2026 &middot; EQS Electric Flagship</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Bottom Minimal Segmented Progress Bars & Controls -->
+        <div class="container evo-bottom">
+          <div class="evo-bars" role="tablist" aria-label="Evolution Slide Progress">
+            <button type="button" class="evo-bar is-active" data-evo-index="0" aria-label="1886 Benz Patent-Motorwagen"></button>
+            <button type="button" class="evo-bar" data-evo-index="1" aria-label="1954 Mercedes-Benz 300 SL Gullwing"></button>
+            <button type="button" class="evo-bar" data-evo-index="2" aria-label="1963 Mercedes-Benz 600"></button>
+            <button type="button" class="evo-bar" data-evo-index="3" aria-label="1981 Mercedes-Benz S-Class W 126"></button>
+            <button type="button" class="evo-bar" data-evo-index="4" aria-label="2026 Mercedes-Benz EQS Flagship"></button>
+          </div>
+
+          <div class="evo-nav-controls">
+            <span class="evo-counter" id="evo-counter">01 / 05</span>
+            <button type="button" class="evo-arrow" id="evo-prev" aria-label="Previous era">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="evo-arrow" id="evo-next" aria-label="Next era">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
         </div>
       </div>
-      
-    </div>
-  </div>
+    </section>
 
+    <!-- =========================================================
+         MERCEDES-AMG PETRONAS F1 (2026 Champions + Championship Numbers + Driver Selector)
+    ========================================================== -->
+    <section class="section f1-section" id="f1" aria-labelledby="f1-heading">
+      <div class="container">
+        <!-- Team Overview: 2026 Double World Champions -->
+        <div class="split-grid split-grid-dark">
+          <div class="split-content reveal">
+            <span class="section-eyebrow section-eyebrow-petronas">2026 Double World Champions &middot; Silver Arrows</span>
+            <h2 class="section-title text-light" id="f1-heading">Mercedes-AMG PETRONAS F1 Team</h2>
+            <p class="section-copy text-light-muted">
+              Mastering Formula 1's landmark 2026 regulation era with the <strong>Mercedes-AMG F1 W17 E PERFORMANCE</strong>,
+              the Silver Arrows stormed back to the summit of world motorsport — sealing a historic ninth Constructors'
+              World Championship in S&atilde;o Paulo while Andrea Kimi Antonelli became the youngest Drivers' World
+              Champion in Formula 1 history.
+            </p>
 
+            <div class="action-row">
+              <a href="https://www.mercedesamgf1.com/" target="_blank" rel="noopener noreferrer" class="btn btn-petronas-pill">
+                Official F1 Team
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
 
+              <div class="social-row" aria-label="Mercedes-AMG F1 Social Media">
+                <a href="https://www.facebook.com/MercedesAMGF1/" target="_blank" rel="noopener noreferrer" class="social-circle social-circle-dark" aria-label="Mercedes-AMG F1 on Facebook">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+                </a>
+                <a href="https://x.com/mercedesamgf1" target="_blank" rel="noopener noreferrer" class="social-circle social-circle-dark" aria-label="Mercedes-AMG F1 on X">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/mercedesamgf1/" target="_blank" rel="noopener noreferrer" class="social-circle social-circle-dark" aria-label="Mercedes-AMG F1 on Instagram">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+              </div>
+            </div>
+          </div>
 
-  <div class="container1">
-    <div class="card">
-      <img src="assets/jadul 1.webp" alt="">
-      <div class="content">
-        <h2>1886 | Benz patent motorcar</h2>
-        <p>The Benz patent motorcar is the world's first automobile. Carl Benz designed it in 1885 and filed for a
-          patent on 29 January 1886 under the name "vehicle with gas engine operation". The patent number 37435, granted
-          by the Imperial Patent Office in Berlin, is the birth certificate of the automobile.</p>
+          <div class="split-media reveal">
+            <figure class="editorial-frame editorial-frame-dark">
+              <img src="assets/petronas.webp" alt="Mercedes-AMG PETRONAS Formula One Team" loading="lazy" width="662" height="500">
+              <figcaption class="frame-caption frame-caption-dark">Brackley &amp; Brixworth &middot; 2026 World Champions</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- =====================================================
+             F1 CHAMPIONSHIP HONOURS & ALL-TIME RECORD STRIP
+        ====================================================== -->
+        <div class="championship-panel reveal" id="f1-records" aria-labelledby="f1-records-heading">
+          <div class="championship-head">
+            <div>
+              <span class="section-eyebrow section-eyebrow-petronas">Silver Arrows Legacy &middot; 1954 &mdash; 2026</span>
+              <h3 class="championship-title" id="f1-records-heading">Formula 1 Championship Record</h3>
+            </div>
+            <span class="championship-badge">2026 Constructors' &amp; Drivers' Double</span>
+          </div>
+
+          <div class="championship-grid">
+            <div class="record-card record-card-highlight">
+              <span class="record-number" data-count="9">9</span>
+              <span class="record-label">Constructors' Titles</span>
+              <span class="record-sub">2014&ndash;2021, 2026</span>
+            </div>
+
+            <div class="record-card record-card-highlight">
+              <span class="record-number" data-count="10">10</span>
+              <span class="record-label">Drivers' Titles</span>
+              <span class="record-sub">1954&ndash;55, 2014&ndash;20, 2026</span>
+            </div>
+
+            <div class="record-card">
+              <span class="record-number" data-count="144">144</span>
+              <span class="record-label">Grand Prix Wins</span>
+              <span class="record-sub">13 Victories in 2026</span>
+            </div>
+
+            <div class="record-card">
+              <span class="record-number" data-count="156">156</span>
+              <span class="record-label">Pole Positions</span>
+              <span class="record-sub">Qualifying Dominance</span>
+            </div>
+
+            <div class="record-card">
+              <span class="record-number" data-count="337">337</span>
+              <span class="record-label">Podium Finishes</span>
+              <span class="record-sub">64 One-Two Finishes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- =====================================================
+             GAME-STYLE INTERACTIVE F1 DRIVER SELECTOR
+        ====================================================== -->
+        <div class="driver-showcase reveal" id="drivers" aria-labelledby="drivers-heading">
+          <div class="driver-showcase-head">
+            <span class="section-eyebrow section-eyebrow-petronas">2026 Official Driver Lineup</span>
+            <h3 class="driver-showcase-title" id="drivers-heading">Meet the Silver Arrows Drivers</h3>
+          </div>
+
+          <div class="driver-hud" id="driver-hud">
+            <div class="driver-hud-main">
+              <!-- Left Character Stage with Flanking Arrows -->
+              <div class="driver-stage">
+                <div class="driver-ghost-num" id="driver-ghost-num" aria-hidden="true">12</div>
+
+                <button type="button" class="driver-switch-arrow driver-arrow-left" id="driver-prev" aria-label="Previous driver">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M15.5 5.2L6.8 12l8.7 6.8V5.2z"></path>
+                  </svg>
+                </button>
+
+                <div class="driver-figure-wrap" id="driver-figure-wrap">
+                  <img id="driver-image" src="assets/driver-antonelli-cutout.png" alt="Andrea Kimi Antonelli #12 full-body portrait" width="420" height="580">
+                </div>
+
+                <button type="button" class="driver-switch-arrow driver-arrow-right" id="driver-next" aria-label="Next driver">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8.5 5.2L17.2 12l-8.7 6.8V5.2z"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Right Telemetry & Character Stats Panel -->
+              <div class="driver-panel">
+                <div class="driver-panel-top">
+                  <div class="driver-name-group">
+                    <div class="driver-name-row">
+                      <h4 class="driver-hud-name" id="driver-name">KIMI ANTONELLI</h4>
+                      <span class="driver-flag-wrap" id="driver-flag" title="Italy" aria-label="Italy">
+                        <svg viewBox="0 0 36 24" width="32" height="21" aria-hidden="true">
+                          <rect width="12" height="24" fill="#009246"/>
+                          <rect x="12" width="12" height="24" fill="#ffffff"/>
+                          <rect x="24" width="12" height="24" fill="#ce2b37"/>
+                        </svg>
+                      </span>
+                    </div>
+                    <span class="driver-hud-level" id="driver-tag">NO. 12 &middot; 2026 WORLD CHAMPION</span>
+                  </div>
+                  <div class="driver-rating-wrap" aria-label="Driver overall season rating">
+                    <span class="driver-rating-label" id="driver-ovr">OVR 97</span>
+                    <div class="driver-rating-track">
+                      <div class="driver-rating-fill" id="driver-ovr-bar" style="width: 97%;"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slanted Game-Style Category Tabs -->
+                <div class="driver-tabs" role="tablist" aria-label="Driver telemetry tabs">
+                  <button type="button" class="driver-tab is-active" role="tab" aria-selected="true" data-driver-tab="performance">
+                    <span>PERFORMANCE</span>
+                  </button>
+                  <button type="button" class="driver-tab" role="tab" aria-selected="false" data-driver-tab="season">
+                    <span>2026 SEASON</span>
+                  </button>
+                  <button type="button" class="driver-tab" role="tab" aria-selected="false" data-driver-tab="career">
+                    <span>CAREER</span>
+                  </button>
+                </div>
+
+                <!-- Animated Horizontal Stat Bars -->
+                <div class="driver-bars" id="driver-bars" aria-live="polite"></div>
+
+                <!-- Signature Machine & Trait Callouts -->
+                <div class="driver-traits">
+                  <div class="driver-trait">
+                    <span class="trait-label" id="driver-trait-1-label">MACHINE</span>
+                    <span class="trait-value" id="driver-trait-1-value">MERCEDES-AMG F1 W17 E PERFORMANCE</span>
+                  </div>
+                  <div class="driver-trait">
+                    <span class="trait-label" id="driver-trait-2-label">SPECIAL ACHIEVEMENT</span>
+                    <span class="trait-value" id="driver-trait-2-value">YOUNGEST WORLD CHAMPION IN F1 HISTORY (20 YRS)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom HUD Bar -->
+            <div class="driver-hud-footer">
+              <div class="hud-roster-pills" role="tablist" aria-label="Select driver">
+                <button type="button" class="hud-roster-pill is-active" data-driver-select="0">
+                  <span class="hud-key">A</span>
+                  <span>#12 KIMI ANTONELLI</span>
+                </button>
+                <button type="button" class="hud-roster-pill" data-driver-select="1">
+                  <span class="hud-key hud-key-alt">B</span>
+                  <span>#63 GEORGE RUSSELL</span>
+                </button>
+              </div>
+
+              <div class="hud-meta-right">
+                <span class="hud-hint">2026 ROSTER &middot; <strong id="driver-counter">01 / 02</strong></span>
+                <a href="https://www.mercedesamgf1.com/drivers" target="_blank" rel="noopener noreferrer" class="hud-profile-link">
+                  Official Profile
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-    </div>
-    <div class="card">
-      <img src="assets/jadul 2.webp" alt="">
-      <div class="content">
-        <h2>1900 | Mercedes 35 hp</h2>
-        <p>In 1900, on the initiative of Emil Jellinek, Daimler-Motoren-Gesellschaft developed a vehicle that deviated
-          significantly from the carriage construction principle usually used up to then. Emil Jellinek initiated the
-          development of a completely new automobile with a light, powerful engine, long wheelbase and low centre of
-          gravity. According to Jellinek's then ten-year-old daughter, the new model to be developed first bore the name
-          "Mercedes".</p>
-      </div>
-
-    </div>
-    <div class="card">
-      <img src="assets/jadul 3.webp" alt="">
-      <div class="content">
-        <h2>1959 | Safety bodyshell with crumple zones: Mercedes-Benz &quot;Fintail&quot; (W 111)</h2>
-        <p>In 1959, Mercedes-Benz introduced an industry-leading innovation – the safety bodyshell. The concept of
-          designer Béla Barényi: crumple zones at the front and rear and a strong passenger compartment in between. The
-          first vehicle was the high-class saloon of the 111 model series, affectionately called the "fintail”.</p>
-
-      </div>
-
-    </div>
-    <div class="card">
-      <img src="assets/gelap.webp" alt="">
-      <div class="content">
-        <h2>1981 | Airbag in series production passenger cars: Mercedes-Benz S-Class (126 model series)</h2>
-        <p>IThe world's first production vehicle with a driver's airbag and seat belt tensioner on the front passenger
-          side was the Mercedes-Benz 126 model series S-Class in 1981. In the even of a crash, an airbag unfolds from
-          the steering wheel within milliseconds and forms a padding between the driver and the wheel. It was to
-          complement the seat belt. Today, there are numerous airbags in the entire vehicle.</p>
-
-      </div>
-
-    </div>
-  </div>
-  <!-- end -->
-   <!-- pembukaan new product -->
-   
-
-   <!-- endingg -->
-   <!-- new product -->
-   <section class="products mb-5">
-		<h2>New Products</h2>
-    <!-- tambahan -->
-    <!-- <div class="video-text-container">
-      <video controls width="400">
-          <source src="assets/NEWWW BROW.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-      </video>
-  
-      <div class="text-content">
-          <h2>Judul Paragraf</h2>
-          <p>
-              Ini adalah contoh paragraf di samping video. Kamu bisa menambahkan deskripsi, 
-              informasi, atau apapun yang relevan dengan video ini.
+    <!-- =========================================================
+         JOURNAL & NEWS (Updated 2026 Headlines)
+    ========================================================== -->
+    <section class="section journal-section" id="journal" aria-labelledby="journal-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">Latest Dispatches &middot; 2026 Season</span>
+          <h2 class="section-title" id="journal-heading">Journal &amp; News</h2>
+          <p class="section-subtitle">
+            Breaking stories from the 2026 championship campaign — celebrating Mercedes-AMG PETRONAS' return
+            to the top of Formula 1, historic driver milestones, and the road to 2027.
           </p>
-      </div>
-  </div> -->
-  
-  
-
-
-
-
-
-
-    <!-- ending tambahan -->
-
-
-
-		<div class="all-products">
-			<div class="product">
-				<img src="assets/BIRU_DONGKERR_1-removebg-preview.png" width="200" height="350">
-				<div class="product-info">
-					<h4 class="product-title">EQS Saloon
-					</h4>
-					<p class="product-price">IDR 2,984,000,000</p>
-					<a class="product-btn" href="#">Buy Now</a>
-
-				</div>
-			</div>
-			<div class="product">
-				<img src="assets/ABU2_1-removebg-preview.png" width="200" height="350">
-				<div class="product-info">
-					<h4 class="product-title">EQE Saloon
-					</h4>
-					<p class="product-price">IDR 2,300,000,000</p>
-					<a class="product-btn" href="#">Buy Now</a>
-
-				</div>
-			</div>
-			<div class="product">
-				<img src="assets/EQB_1-removebg-preview.png" width="200" height="350">
-				<div class="product-info">
-					<h4 class="product-title">EQB
-					</h4>
-					<p class="product-price">IDR 1,655,000,000</p>
-					<a class="product-btn" href="#">Buy Now</a>
-
-				</div>
-			</div>
-			<div class="product">
-				<img src="assets/SUV_1-removebg-preview.png" width="200" height="350">
-				<div class="product-info">
-					<h4 class="product-title">EQS SUV
-						</h4>
-					<p class="product-price">IDR 3,650,000,000</p>
-					<a class="product-btn" href="#">Buy Now</a>
-
-				</div>
-			</div>
-		</div>
-	</section>
-<!-- end -->
-
-  <!-- amg f1 -->
-  <div class="Brands">
-    <div class="Brand-wrapper">
-      <img width="300" height="150" src="assets/ teamm f111.png" alt="logo">
-      <img width="300" height="150" src="assets/ teamm f111.png" alt="logo">
-      <img width="300" height="150" src="assets/ teamm f111.png" alt="logo">
-      <img width="300" height="150" src="assets/ teamm f111.png" alt="logo">
-    </div>
-  </div>
-
-  <div style="background-color: #f8f8f8;" class="about-us">
-    <div class="container">
-      <div class="row">
-        <div class="flex">
-          <h1>Mercedes AMG Petronas F1 Team</h1>
-          <h3>Mercedes-Benz, a German luxury automotive brand of the Mercedes-Benz Group, has been involved in Formula
-            One as both team owner and engine manufacturer for various periods since 1954. The current Mercedes-AMG
-            Petronas F1 Team is based in Brackley, England, and possesses a German licence.</h3>
-          <div class="social-links">
-            <a href="https://web.facebook.com/MercedesAMGF1/?locale=id_ID&_rdc=1&_rdr"> <i
-                class="fab fa-facebook-f"></i></a></a>
-            <a href="https://x.com/mercedesamgf1"> <i class="fab fa-twitter"></i></a></a>
-            <a href="https://www.instagram.com/mercedesamgf1/?hl=en"> <i class="fab fa-instagram"></i></a></a>
-          </div>
-          <a href="https://www.mercedesamgf1.com/" class="btn">Mercedes AMG Petronas</a>
-
-
         </div>
-        <div class="flex">
-          <img width="662" height="500" src="assets/petronas.webp" alt="PETRONAS">
+
+        <div class="journal-grid">
+          <!-- News 1: Kimi Antonelli 2026 World Champion -->
+          <article class="journal-card reveal">
+            <div class="journal-media">
+              <img src="assets/nyobaa kimii.avif" alt="Andrea Kimi Antonelli celebrating the 2026 F1 World Championship" loading="lazy">
+              <span class="date-pill">Dec 2026</span>
+            </div>
+            <div class="journal-body">
+              <span class="journal-tag">World Champion</span>
+              <h3 class="journal-title">Kimi Antonelli Crowned Youngest Formula 1 World Champion in History</h3>
+              <p class="journal-excerpt">
+                At just 20 years old, Italian sensation Andrea Kimi Antonelli captured his maiden FIA Formula 1
+                World Drivers' Championship with 10 Grand Prix wins and 18 podiums — sealing the crown in Mexico City.
+              </p>
+              <a href="https://www.mercedesamgf1.com/news" target="_blank" rel="noopener noreferrer" class="journal-cta">
+                Read More
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- News 2: Mercedes W17 Seals 9th Constructors' Title -->
+          <article class="journal-card reveal">
+            <div class="journal-media">
+              <img src="assets/petronas.webp" alt="Mercedes-AMG PETRONAS F1 Team seals 9th Constructors' Championship" loading="lazy">
+              <span class="date-pill">Nov 2026</span>
+            </div>
+            <div class="journal-body">
+              <span class="journal-tag">Constructors' Crown</span>
+              <h3 class="journal-title">Mercedes-AMG F1 W17 Seals Ninth Constructors' Championship in S&atilde;o Paulo</h3>
+              <p class="journal-excerpt">
+                Engineered for F1's sweeping 2026 active-aerodynamics and sustainable-fuel era, the W17 delivered
+                13 victories and 736 points to bring the Constructors' trophy back to Brackley for the first time since 2021.
+              </p>
+              <a href="https://www.mercedesamgf1.com/news" target="_blank" rel="noopener noreferrer" class="journal-cta">
+                Read More
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- News 3: Kuala Lumpur Celebration & 2027 Outlook -->
+          <article class="journal-card reveal">
+            <div class="journal-media">
+              <img src="assets/kimiiii.avif" alt="Kimi Antonelli and Mercedes-AMG PETRONAS preparing for 2027" loading="lazy">
+              <span class="date-pill">Dec 2026</span>
+            </div>
+            <div class="journal-body">
+              <span class="journal-tag">Paddock Spotlight</span>
+              <h3 class="journal-title">Antonelli &amp; Russell Celebrate Double Crown in Kuala Lumpur Ahead of 2027</h3>
+              <p class="journal-excerpt">
+                Fresh from the FIA Prize Giving Gala and George Russell's three-win P3 campaign, the championship
+                duo thrilled fans beneath the PETRONAS Twin Towers before turning focus to defending both titles in 2027.
+              </p>
+              <a href="https://www.formula1.com/en/latest/all" target="_blank" rel="noopener noreferrer" class="journal-cta">
+                Read More
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- blogg -->
-  <div class="container2">
-    <div class="blog-section">
-      <div class="title">
-        <h2>blog and news</h2>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+    <!-- =========================================================
+         OUR PARTNERS (Official 2026 Mercedes-AMG PETRONAS Roster)
+    ========================================================== -->
+    <section class="section partners-section" id="partners" aria-labelledby="partners-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow section-eyebrow-petronas">Official 2026 Roster &middot; Global Alliances</span>
+          <h2 class="section-title text-light" id="partners-heading">Our Partners</h2>
+          <p class="section-subtitle text-light-muted">
+            The Title, Principal, and Official Team Partners powering the 2026 Mercedes-AMG PETRONAS Formula One Team.
+          </p>
+        </div>
+
+        <!-- Tier 1: Title & Principal Partners (2026) -->
+        <p class="partners-tier-label reveal">Title &amp; Principal Partners</p>
+        <div class="partners-wall partners-wall-principal reveal">
+          <a href="https://www.petronas.com/" target="_blank" rel="noopener noreferrer" class="partner-cell partner-cell-principal" aria-label="PETRONAS — Title & Technical Partner">
+            <img src="assets/partners/petronas.svg" alt="PETRONAS" class="partner-logo partner-invert partner-logo-tall" loading="lazy">
+            <span class="partner-caption">Title &amp; Technical Partner</span>
+          </a>
+
+          <a href="https://www.ineos.com/" target="_blank" rel="noopener noreferrer" class="partner-cell partner-cell-principal" aria-label="INEOS — Principal Partner">
+            <img src="assets/partners/ineos.svg" alt="INEOS" class="partner-logo partner-invert partner-logo-lg" loading="lazy">
+            <span class="partner-caption">Principal Partner</span>
+          </a>
+
+          <a href="https://www.microsoft.com/" target="_blank" rel="noopener noreferrer" class="partner-cell partner-cell-principal" aria-label="Microsoft — Principal Partner">
+            <img src="assets/partners/microsoft.svg" alt="Microsoft" class="partner-logo partner-invert partner-logo-lg" loading="lazy">
+            <span class="partner-caption">Principal Partner</span>
+          </a>
+
+          <a href="https://www.crowdstrike.com/" target="_blank" rel="noopener noreferrer" class="partner-cell partner-cell-principal" aria-label="CrowdStrike — Principal Partner">
+            <img src="assets/STRIKEE-removebg-preview.png" alt="CrowdStrike" class="partner-logo partner-invert partner-logo-lg" loading="lazy">
+            <span class="partner-caption">Principal Partner</span>
+          </a>
+        </div>
+
+        <!-- Tier 2: Official 2026 Team Partners -->
+        <p class="partners-tier-label reveal">Official 2026 Team Partners</p>
+        <div class="partners-wall partners-wall-team reveal">
+          <a href="https://www.adidas.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="adidas">
+            <img src="assets/partners/adidas.svg" alt="adidas" class="partner-logo partner-invert partner-logo-md" loading="lazy">
+            <span class="partner-caption">adidas &middot; Official Kit</span>
+          </a>
+
+          <a href="https://www.sap.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="SAP">
+            <img src="assets/partners/sap.svg" alt="SAP" class="partner-logo partner-logo-md" loading="lazy">
+            <span class="partner-caption">SAP</span>
+          </a>
+
+          <a href="https://www.teamviewer.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="TeamViewer">
+            <img src="assets/Rectangle 8.png" alt="TeamViewer" class="partner-logo partner-screen" loading="lazy">
+            <span class="partner-caption">TeamViewer</span>
+          </a>
+
+          <a href="https://www.qualcomm.com/snapdragon" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="Snapdragon">
+            <img src="assets/partners/snapdragon.svg" alt="Snapdragon" class="partner-logo partner-invert" loading="lazy">
+            <span class="partner-caption">Snapdragon</span>
+          </a>
+
+          <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="WhatsApp">
+            <img src="assets/Rectangle 14.png" alt="WhatsApp" class="partner-logo partner-screen" loading="lazy">
+            <span class="partner-caption">WhatsApp</span>
+          </a>
+
+          <a href="https://stripe.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="Stripe">
+            <img src="assets/partners/stripe.svg" alt="Stripe" class="partner-logo partner-invert partner-logo-md" loading="lazy">
+            <span class="partner-caption">Stripe</span>
+          </a>
+
+          <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="Vercel">
+            <img src="assets/partners/vercel.svg" alt="Vercel" class="partner-logo partner-invert" loading="lazy">
+            <span class="partner-caption">Vercel</span>
+          </a>
+
+          <a href="https://www.ubs.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="UBS">
+            <img src="assets/partners/ubs.svg" alt="UBS" class="partner-logo partner-invert partner-logo-md" loading="lazy">
+            <span class="partner-caption">UBS</span>
+          </a>
+
+          <a href="https://www.amd.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="AMD">
+            <img src="assets/AMD-removebg-preview.png" alt="AMD" class="partner-logo partner-invert" loading="lazy">
+            <span class="partner-caption">AMD</span>
+          </a>
+
+          <a href="https://www.signify.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="Signify">
+            <img src="assets/Signify_logo.-removebg-preview.png" alt="Signify" class="partner-logo partner-invert" loading="lazy">
+            <span class="partner-caption">Signify</span>
+          </a>
+
+          <a href="https://www.solera.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="Solera">
+            <img src="assets/solera-removebg-preview.png" alt="Solera" class="partner-logo partner-invert" loading="lazy">
+            <span class="partner-caption">Solera</span>
+          </a>
+
+          <a href="https://www.akkodis.com/" target="_blank" rel="noopener noreferrer" class="partner-cell" aria-label="Akkodis">
+            <img src="assets/akkodis-removebg-preview.png" alt="Akkodis" class="partner-logo partner-invert" loading="lazy">
+            <span class="partner-caption">Akkodis</span>
+          </a>
+        </div>
       </div>
-      <div class="cards">
-        <!-- 1 -->
-        <div class="kartu">
-          <div class="imggg-section">
-            <img src="assets/kimiii.jpeg" alt="">
-          </div>
-          <div class="konten">
-            <h4>Mercedes risks hiring the first F1 rookie driver in 70 years</h4>
-            <p>KBRN, Redelong: Andrea Kimi Antonelli has finally been announced as the replacement for Lewis Hamilton
-              who has won the Formula 1 world championship seven times</p>
-            <a
-              href="https://www.rri.co.id/otosport/962617/resiko-mercedes-rekrut-pembalap-rookie-f1-pertama-dalam-70-tahun">Read
-              More</a>
-          </div>
-          <div class="posted-date text-white">
-            <p>24 hours ago</p>
-          </div>
-        </div>
-        <!-- 2 -->
-        <div class="kartu">
-          <div class="imggg-section">
-            <img src="assets/lewiss.webp" alt="">
-          </div>
-          <div class="konten">
-            <h4>Lewis Hamilton opens up about Mercedes advice</h4>
-            <p>Hamilton won the first of his joint-record seven World Championships with McLaren in 2008, yet decided to leave four years later for a Mercedes </p>
-            <!-- <h4>‘Career over’ – Lewis Hamilton opens up on Mercedes advice after ‘worst decision’ became ‘best ever’
-            </h4>
-            <p>Hamilton won the first of his joint-record seven World Championships with McLaren in 2008, yet decided to
-              leave four years later for a Mercedes team with just one race victory in three seasons.</p> -->
-            <a href="https://www.planetf1.com/news/lewis-hamilton-career-over-mercedes-advice-worst-decision">Read
-              More</a>
-          </div>
-          <div class="posted-date text-white">
-            <p>1 day ago</p>
-          </div>
-        </div>
-        <!-- 3 -->
+    </section>
 
-        <div class="kartu">
-          <div class="imggg-section">
-            <img src="assets/nyobaa kimii.avif" alt="">
+    <!-- =========================================================
+         VOICES / TESTIMONIALS (Refined Luxury Editorial Showcase)
+    ========================================================== -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow text-light-muted">Voices of the Star</span>
+          <h2 class="section-title text-light" id="testimonials-heading">Testimonials</h2>
+        </div>
+
+        <div class="testimonial-showcase reveal" id="testimonial-carousel" role="region" aria-roledescription="carousel" aria-label="Mercedes-Benz Voices">
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carousel-track">
+              <!-- Slide 1: Ola Källenius -->
+              <figure class="testimonial-slide is-active" aria-hidden="false">
+                <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+                <blockquote class="testimonial-quote">
+                  Our ambition has never wavered: to build the world's most desirable cars while honoring
+                  140 years of pioneering craft, safety, and championship-winning engineering.
+                </blockquote>
+                <figcaption class="testimonial-author-card">
+                  <div class="testimonial-avatar">
+                    <img src="assets/ola_kaellenius_.jpg" alt="Ola Källenius, Chairman of Mercedes-Benz Group AG" loading="lazy">
+                  </div>
+                  <div class="testimonial-author-meta">
+                    <span class="author-name">Ola K&auml;llenius</span>
+                    <span class="author-role">Chairman of the Board, Mercedes-Benz Group AG</span>
+                  </div>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 2: Andrea Kimi Antonelli -->
+              <figure class="testimonial-slide" aria-hidden="true">
+                <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+                <blockquote class="testimonial-quote">
+                  Winning the 2026 World Championship with the Silver Arrows is a dream shaped by every
+                  engineer at Brackley and Brixworth who believed in a bold new generation.
+                </blockquote>
+                <figcaption class="testimonial-author-card">
+                  <div class="testimonial-avatar">
+                    <img src="assets/nyobaa kimii.avif" alt="Andrea Kimi Antonelli, 2026 Formula 1 World Champion" loading="lazy">
+                  </div>
+                  <div class="testimonial-author-meta">
+                    <span class="author-name">Andrea Kimi Antonelli</span>
+                    <span class="author-role">2026 FIA Formula 1 World Champion &middot; #12</span>
+                  </div>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 3: Lewis Hamilton -->
+              <figure class="testimonial-slide" aria-hidden="true">
+                <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+                <blockquote class="testimonial-quote">
+                  Every championship fought under the three-pointed star is forged through relentless
+                  precision, shared purpose, and a refusal to ever stop pushing the frontier.
+                </blockquote>
+                <figcaption class="testimonial-author-card">
+                  <div class="testimonial-avatar">
+                    <img src="assets/LEWISSS TEST.jpg" alt="Lewis Hamilton, Seven-Time Formula 1 World Champion" loading="lazy">
+                  </div>
+                  <div class="testimonial-author-meta">
+                    <span class="author-name">Lewis Hamilton</span>
+                    <span class="author-role">Seven-Time Formula 1 World Champion &middot; Silver Arrows Legend</span>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
           </div>
-          <div class="konten">
-            <h4>kimi antonelli chooses the number he wants in F1.</h4>
-            <p>Kimi Antonelli has confirmed the car number he would like to use when his Formula 1 career officially begins in 2025, subject to approval from the FIA.</p>
-            <!-- <h4>Kimi Antonelli has confirmed the car number he would like to use when his Formula 1 career officially begins in 2025, subject to approval from the FIA.</h4>
-            <p>Antonelli was announced as Lewis Hamilton’s future replacement at Mercedes during last weekend’s Italian Grand Prix, where the home driver also made his FP1 debut.</p> -->
-            <a
-              href="https://www.formula1.com/en/latest/article/antonelli-confirms-car-number-he-wants-to-use-for-start-of-formula-1-career.2FIIOiCp12yTdcG30ZeRq9">Read
-              More</a>
-          </div>
-          <div class="posted-date text-white">
-            <p>5 Days ago</p>
+
+          <div class="testimonial-bar">
+            <span class="testimonial-counter" id="testimonial-counter">01 / 03</span>
+
+            <div class="carousel-dots" role="tablist" aria-label="Choose a testimonial">
+              <button type="button" class="carousel-dot is-active" role="tab" aria-selected="true" aria-label="Testimonial 1" data-slide="0"></button>
+              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="Testimonial 2" data-slide="1"></button>
+              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="Testimonial 3" data-slide="2"></button>
+            </div>
+
+            <div class="carousel-arrows">
+              <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Previous testimonial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button type="button" class="carousel-btn" id="carousel-next" aria-label="Next testimonial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-  <!-- amg f1 end -->
-   <!-- our partner -->
-   <div class="partners">
-    <h2>Our <span>partner</span></h2>
-    <div class="partner-wrapper">
-        <img src="assets/Rectangle 1.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 10.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 11.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 12.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 13.png" alt="logo brand" width="250" height="100">
+    </section>
+  </main>
 
-        <img src="assets/Rectangle 14.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 5.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 6.png" alt="logo brand" width="250" height="100">
-        <img src="assets/Rectangle 7.png" alt="logo brand"  width="250" height="100">
-        <img src="assets/Rectangle 8.png" alt="logo brand"  width="250" height="100">
-    </div>
-</div>
+  <!-- =========================================================
+       FOOTER (Preserved Centered Form + Refined Luxury Polish)
+  ========================================================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-container">
+      <div class="footer-brand-wrap">
+        <a href="#story" class="brand-lockup footer-brand" aria-label="Back to top — Mercedes-Benz">
+          <img src="assets/New logo.png" alt="Mercedes-Benz Star" class="brand-star" width="46" height="46">
+          <span class="brand-wordmark">Mercedes-Benz</span>
+        </a>
+        <p class="footer-tagline">The Best or Nothing &middot; Heritage, Innovation &amp; Motorsport Since 1886</p>
+      </div>
 
-   <!-- testimonial -->
-   <section class="testimonial">
-    <div class="row">
-       <div class="col-12 d-flex align-items-center justify-content-center flex-  column">
-           <h2 class="section-heading">testimonial</h2>
-        </div>
+      <div class="footer-socials" aria-label="Follow Mercedes-Benz">
+        <a href="https://www.facebook.com/MercedesBenzID/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/mercedesbenzid/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://x.com/MercedesBenz" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@MercedesBenz" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+        <a href="https://www.mercedes-benz.com/" target="_blank" rel="noopener noreferrer" aria-label="Mercedes-Benz Official Website">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <ul>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#museum">Museum</a></li>
+          <li><a href="#evolution">Evolution</a></li>
+          <li><a href="#f1">AMG F1</a></li>
+          <li><a href="#journal">Journal</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="container">
-      <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-indicators">
-         <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1">
-             </button>
-         <button type="button" data-bs-target="#carouselExampleCaptions" data-bs- slide-to="1" aria-label="Slide 2">
-         </button>
-        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-
-         slide-to="2" aria-label="Slide 3">
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">&copy; 2026 Mercedes-Benz Showcase &middot; Designed by <span class="designer">Pelangi Pagi</span></p>
+        <a href="#story" class="back-to-top" aria-label="Back to top">
+          Back to top
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE SEARCH OVERLAY
+  ========================================================== -->
+  <div class="modal-overlay" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+    <div class="modal-dialog search-dialog">
+      <div class="modal-head">
+        <h2 id="search-modal-title" class="modal-label">Search Mercedes-Benz</h2>
+        <button type="button" class="icon-btn modal-close" data-close-modal="search-modal" aria-label="Close search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
-       </div>               
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <div class="carousel-img">
-           <img src="assets/ola_kaellenius_.jpg">
-          </div>
-          <div class="carousel-caption">
-           <h5 class="testimonial-name">Ola Kallenius</h5>
-           <p><i class="bi bi-quote testimonial-icon"></i>Lorem ipsum dolor sit amet  consectetur,adipisicing elit. Distinctio odit nemo necessitatibus. Eligendi fugit sed itaque quas! Natus cumque, laudantium rerum vel quos  voluptatem! Nisi fugiat enim cupiditate ducimus quaerat?</p>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <div class="carousel-img">
-           <img src="assets/LEWISSS TEST.jpg">
-          </div>
-          <div class="carousel-caption">
-           <h5 class="testimonial-name">Lewis Hamilton</h5>
-           <p><i class="bi bi-quote testimonial-icon"></i>Lorem ipsum dolor sit amet  consectetur,adipisicing elit. Distinctio odit nemo necessitatibus. Eligendi fugit sed itaque quas! Natus cumque, laudantium rerum vel quos voluptatem! Nisi fugiat enim cupiditate ducimus quaerat?</p>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <div class="carousel-img">
-           <img src="assets/CEO.webp">
-          </div>
-          <div class="carousel-caption">
-           <h5 class="testimonial-name">Ola Kallenius</h5>
-           <p><i class="bi bi-quote testimonial-icon"></i>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio odit nemo necessitatibus. Eligendi fugit sed itaque quas! Natus cumque, laudantium rerum vel quos voluptatem! Nisi fugiat enim cupiditate ducimus quaerat?</p>
-          </div>
-        </div>
-       </div>
-       <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-       <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-       <span class="visually-hidden">Previous</span>
-     </button>
-     <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-     </button>
+      </div>
+
+      <form class="search-input-wrap" id="search-form" role="search">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line></svg>
+        <input type="search" id="search-input" placeholder="Search 1886, 300 SL, 2026 EQS, Antonelli, Russell, F1 titles..." autocomplete="off" aria-label="Search site content">
+        <button type="button" class="search-clear-btn" id="search-clear" aria-label="Clear search" hidden>Clear</button>
+        <button type="submit" class="search-go-btn">Go</button>
+      </form>
+
+      <div class="search-results" id="search-results" aria-live="polite"></div>
     </div>
   </div>
- </section>
- <!--End testimonial-->
- <!-- footer -->
-  
- <!-- pooter baru -->
- <footer>
-  <div class="footerContainer">
-      <div class="socialIcons">
-          <a href=""><i class="fa-brands fa-facebook"></i></a>
-          <a href=""><i class="fa-brands fa-instagram"></i></a>
-          <a href=""><i class="fa-brands fa-twitter"></i></a>
-          <a href=""><i class="fa-brands fa-google-plus"></i></a>
-          <a href=""><i class="fa-brands fa-youtube"></i></a>
-      </div>
-      <div class="footerNav">
-          <ul><li><a href="">Mercedes</a></li>
-              <li><a href="">History</a></li>
-              <li><a href="">New Product</a></li>
-              <li><a href="">Mercedes-AMG PETRONAS</a></li>
-              <li><a href="">Customer</a></li>
-          </ul>
-      </div>
-      
-  </div>
-  <div class="footerBottom">
-      <p> &copy;2024; Designed by <span class="designer">Pelangi pagi</span></p>
-  </div>
-</footer>
 
-   
-  <!-- JS -->
-  <script src="bootstrap/bootstrap-5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- bootstrap jd via CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- =========================================================
+       EVOLUTION STORY DETAIL MODAL
+  ========================================================== -->
+  <div class="modal-overlay" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="modal-dialog detail-dialog">
+      <button type="button" class="icon-btn modal-close detail-close" data-close-modal="detail-modal" aria-label="Close details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <div class="detail-media-wrap">
+        <img id="detail-image" src="" alt="">
+        <span class="detail-badge" id="detail-badge"></span>
+      </div>
+
+      <div class="detail-content">
+        <span class="detail-kicker" id="detail-kicker"></span>
+        <h3 class="detail-title" id="detail-modal-title"></h3>
+        <p class="detail-desc" id="detail-desc"></p>
+        <dl class="detail-specs" id="detail-specs"></dl>
+        <div class="detail-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-dark-pill" id="detail-cta">
+            Explore Official Page
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          <button type="button" class="btn btn-ghost-pill" data-close-modal="detail-modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
 </body>
 
 </html>
