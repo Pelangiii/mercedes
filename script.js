@@ -478,7 +478,6 @@
   const driverPrevBtn = document.getElementById("driver-prev");
   const driverNextBtn = document.getElementById("driver-next");
   const driverTabBtns = Array.from(document.querySelectorAll(".driver-tab[data-driver-tab]"));
-  const driverRosterPills = Array.from(document.querySelectorAll(".hud-roster-pill[data-driver-select]"));
 
   let activeDriverIndex = 0;
   let activeDriverTab = "performance";
@@ -540,10 +539,6 @@
       driverFigureWrap?.classList.remove("is-switching");
     };
 
-    driverRosterPills.forEach((pill, idx) => {
-      pill.classList.toggle("is-active", idx === activeDriverIndex);
-    });
-
     if (animateSwitch && driverFigureWrap) {
       driverFigureWrap.classList.add("is-switching");
       window.setTimeout(applyDriverData, 170);
@@ -554,15 +549,6 @@
 
   driverPrevBtn?.addEventListener("click", () => renderDriver(activeDriverIndex - 1));
   driverNextBtn?.addEventListener("click", () => renderDriver(activeDriverIndex + 1));
-
-  driverRosterPills.forEach((pill) => {
-    pill.addEventListener("click", () => {
-      const idx = Number(pill.dataset.driverSelect || 0);
-      if (idx !== activeDriverIndex) {
-        renderDriver(idx);
-      }
-    });
-  });
 
   driverTabBtns.forEach((tabBtn) => {
     tabBtn.addEventListener("click", () => {
