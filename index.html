@@ -26,6 +26,7 @@
        HEADER / NAVBAR (Synced to Site Sections)
   ========================================================== -->
   <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     <div class="container header-inner">
       <a href="#story" class="brand-lockup" aria-label="Mercedes-Benz Home">
         <img src="assets/New logo.png" alt="Mercedes-Benz Star" class="brand-star" width="40" height="40">
@@ -100,35 +101,33 @@
     ========================================================== -->
     <section class="hero" id="story" aria-labelledby="hero-title">
       <div class="hero-media" aria-hidden="true">
-        <video class="hero-video" id="hero-video" autoplay muted loop playsinline poster="assets/HEROOOOOOO.jpg">
-          <source src="assets/EAKK.mp4" type="video/mp4">
-        </video>
+        <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="none" poster="assets/HEROOOOOOO.jpg" data-src="assets/EAKK.mp4"></video>
         <div class="hero-mobile-pattern"></div>
         <div class="hero-scrim"></div>
       </div>
 
       <div class="container hero-container">
-        <div class="hero-content reveal">
-          <span class="hero-eyebrow">Since 1886 &middot; History &amp; Brand World</span>
-          <h1 class="hero-title" id="hero-title">
+        <div class="hero-content">
+          <span class="hero-eyebrow hero-stagger" style="--stagger: 0;">Since 1886 &middot; History &amp; Brand World</span>
+          <h1 class="hero-title hero-stagger" id="hero-title" style="--stagger: 1;">
             Where heritage,<br>
             engineering, and icons<br>
             come together
           </h1>
-          <p class="hero-lead">
+          <p class="hero-lead hero-stagger" style="--stagger: 2;">
             From the very first Patent Motorwagen in 1886 to the precision of modern Formula 1 engineering,
             explore over a century of Mercedes-Benz innovation. Step inside our curated archive,
             discover the stories behind iconic silhouettes, and see how every milestone continues to shape
             the future of mobility.
           </p>
 
-          <div class="hero-cta-group">
+          <div class="hero-cta-group hero-stagger" style="--stagger: 3;">
             <a href="#evolution" class="btn btn-pill-primary">Explore</a>
             <a href="#museum" class="btn btn-pill-outline">Visit The Museum</a>
           </div>
 
           <!-- Across eras & divisions -->
-          <div class="hero-divisions">
+          <div class="hero-divisions hero-stagger" style="--stagger: 4;">
             <p class="divisions-label">Across eras &amp; divisions</p>
             <div class="divisions-logos" role="list" aria-label="Mercedes-Benz Divisions">
               <!-- Mercedes-EQ -> jumps to 2026 EQS Evolution slide -->
@@ -402,31 +401,31 @@
           </div>
 
           <div class="championship-grid">
-            <div class="record-card record-card-highlight">
+            <div class="record-card record-card-highlight reveal" style="--reveal-delay: 0ms;">
               <span class="record-number" data-count="9">9</span>
               <span class="record-label">Constructors' Titles</span>
               <span class="record-sub">2014 to 2021, 2026</span>
             </div>
 
-            <div class="record-card record-card-highlight">
+            <div class="record-card record-card-highlight reveal" style="--reveal-delay: 80ms;">
               <span class="record-number" data-count="10">10</span>
               <span class="record-label">Drivers' Titles</span>
               <span class="record-sub">1954, 1955, 2014 to 2020, 2026</span>
             </div>
 
-            <div class="record-card">
+            <div class="record-card reveal" style="--reveal-delay: 160ms;">
               <span class="record-number" data-count="144">144</span>
               <span class="record-label">Grand Prix Wins</span>
               <span class="record-sub">13 Victories in 2026</span>
             </div>
 
-            <div class="record-card">
+            <div class="record-card reveal" style="--reveal-delay: 240ms;">
               <span class="record-number" data-count="156">156</span>
               <span class="record-label">Pole Positions</span>
               <span class="record-sub">Qualifying Dominance</span>
             </div>
 
-            <div class="record-card">
+            <div class="record-card reveal" style="--reveal-delay: 320ms;">
               <span class="record-number" data-count="337">337</span>
               <span class="record-label">Podium Finishes</span>
               <span class="record-sub">64 One Two Finishes</span>
@@ -549,7 +548,7 @@
 
         <div class="journal-grid">
           <!-- News 1: Kimi Antonelli 2026 World Champion -->
-          <article class="journal-card reveal">
+          <article class="journal-card reveal" style="--reveal-delay: 0ms;">
             <div class="journal-media">
               <img src="assets/nyobaa kimii.avif" alt="Andrea Kimi Antonelli celebrating the 2026 F1 World Championship" loading="lazy">
               <span class="date-pill">Dec 2026</span>
@@ -569,7 +568,7 @@
           </article>
 
           <!-- News 2: Mercedes W17 Seals 9th Constructors' Title -->
-          <article class="journal-card reveal">
+          <article class="journal-card reveal" style="--reveal-delay: 110ms;">
             <div class="journal-media">
               <img src="assets/petronas.webp" alt="Mercedes AMG PETRONAS F1 Team seals 9th Constructors' Championship" loading="lazy">
               <span class="date-pill">Nov 2026</span>
@@ -589,7 +588,7 @@
           </article>
 
           <!-- News 3: Kuala Lumpur Celebration & 2027 Outlook -->
-          <article class="journal-card reveal">
+          <article class="journal-card reveal" style="--reveal-delay: 220ms;">
             <div class="journal-media">
               <img src="assets/kimiiii.avif" alt="Kimi Antonelli and Mercedes AMG PETRONAS preparing for 2027" loading="lazy">
               <span class="date-pill">Dec 2026</span>
