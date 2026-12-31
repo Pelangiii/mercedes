@@ -228,11 +228,6 @@ ul {
   width: 40px;
   height: 40px;
   object-fit: contain;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.brand-lockup:hover .brand-star {
-  transform: rotate(12deg) scale(1.04);
 }
 
 .brand-wordmark {
@@ -827,11 +822,6 @@ ul {
   width: 100%;
   height: auto;
   display: block;
-  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.editorial-frame:hover img {
-  transform: scale(1.02);
 }
 
 .frame-caption {
@@ -1720,11 +1710,6 @@ ul {
   height: 100%;
   object-fit: cover;
   object-position: center 20%;
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.journal-card:hover .journal-media img {
-  transform: scale(1.05);
 }
 
 .date-pill {
@@ -1853,8 +1838,7 @@ ul {
   width: auto;
   height: auto;
   object-fit: contain;
-  opacity: 0.8;
-  transition: opacity 0.28s ease, transform 0.28s ease;
+  opacity: 0.9;
 }
 
 .partner-logo-lg {
@@ -1878,11 +1862,6 @@ ul {
 
 .partner-screen {
   mix-blend-mode: screen;
-}
-
-.partner-cell:hover .partner-logo {
-  opacity: 1;
-  transform: translateY(-4px);
 }
 
 .partner-caption {
